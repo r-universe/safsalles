@@ -5,4 +5,4 @@
 [submodule "memga"]
 	path = memga
 	url = https://github.com/safsalles/portfolio-ds
-	subdir = mem-ga/r
+	subdir = metodo-formacao-grupos/r
